@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I'm Divyansh Singh Chouhan  
 
-<!--
-**divyansh21528/divyansh21528** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year **Computer Science Engineering** student at **VIT Bhopal**  
+💻 Passionate about learning programming and building real-world projects  
+🚀 Currently exploring new technologies and improving problem-solving skills  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 What I'm Learning
+- Programming fundamentals (C, Python)  
+- Data Structures & Algorithms  
+- Web Development (HTML, CSS, JavaScript)  
+
+---
+
+## 🎯 Goals
+- Build strong coding skills  
+- Contribute to open-source projects  
+- Create useful and impactful applications  
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: *(www.linkedin.com/in/divyansh-singh-chouhan-832aa4399)*
+
+---
+
+## ⚡ Fun Fact
+I’m just getting started in tech and excited to learn something new every day!
